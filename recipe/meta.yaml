@@ -1,4 +1,4 @@
-{% set version = "0.6-7" %}
+{% set version = "0.6-8" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ivreg_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ivreg/ivreg_{{ version }}.tar.gz
-  sha256: 70682af9a892eb87814de9c1aa9138e0bf9b0493ce661345be04898cdc87df49
+  sha256: cc750dc4596a41ceabc7aaccd8c831db9a56025a4b7f7b3b6bae79efd57455b5
 
 build:
   number: 0
