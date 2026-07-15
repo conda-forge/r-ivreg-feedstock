@@ -3,7 +3,7 @@ About r-ivreg-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-ivreg-feedstock/blob/main/LICENSE.txt)
 
-Home: https://john-d-fox.github.io/ivreg/
+Home: https://zeileis.github.io/ivreg/
 
 Package license: GPL-2.0-or-later
 
@@ -13,10 +13,11 @@ Current build status
 ====================
 
 
-<table><tr><td>All platforms:</td>
+<table><tr>
+    <td>All platforms:</td>
     <td>
-      <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=17823&branchName=main">
-        <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/r-ivreg-feedstock?branchName=main">
+      <a href="https://github.com/conda-forge/r-ivreg-feedstock/actions/workflows/conda-build.yml">
+        <img src="https://github.com/conda-forge/r-ivreg-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
       </a>
     </td>
   </tr>
