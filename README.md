@@ -3,7 +3,7 @@ About r-ivreg-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-ivreg-feedstock/blob/main/LICENSE.txt)
 
-Home: https://john-d-fox.github.io/ivreg/
+Home: https://zeileis.github.io/ivreg/
 
 Package license: GPL-2.0-or-later
 
